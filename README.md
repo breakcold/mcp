@@ -32,6 +32,7 @@ For user sign-in applications managed by Breakcold, send `X-Breakcold-Organizati
 - [LM Studio](./examples/lm-studio.md)
 - [LibreChat](./examples/librechat.md)
 - [Microsoft 365 Copilot](./examples/microsoft-365-copilot.md)
+- [Automatio](./examples/automatio.md)
 
 ## Skill
 
